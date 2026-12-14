@@ -1,0 +1,7 @@
+package-as: SmartProfessionPlanner
+
+ignore:
+  - CLAUDE.md
+  - CURSEFORGE.md
+  - CHANGELOG.md
+  - README.md

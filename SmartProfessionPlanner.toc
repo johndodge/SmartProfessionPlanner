@@ -1,0 +1,23 @@
+## Interface: 16001
+## Title: Smart Profession Planner
+## Notes: Cheapest way to level a profession, from live auction house prices. Also saves full scans and your crafting cooldowns. /spp
+## Author: Tieme
+## Version: 3.3.0
+## SavedVariables: SmartProfessionPlannerScan, SmartProfessionPlannerCooldowns, SmartProfessionPlannerDB
+## OptionalDeps: Auctionator, ForeverCompanion
+
+Core.lua
+scan\Reader.lua
+scan\Store.lua
+scan\Panel.lua
+scan\Watch.lua
+scan\Auto.lua
+cooldowns\Cooldowns.lua
+planner\Data.lua
+planner\Prices.lua
+planner\Planner.lua
+ui\Content.lua
+ui\Window.lua
+ui\Craft.lua
+ui\Mail.lua
+Cmds.lua
